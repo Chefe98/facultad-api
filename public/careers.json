@@ -1,0 +1,49 @@
+  {
+  "careers": [
+    {
+      "id": 1,
+      "name": "Information Systems Engineering",
+      "institutions": [1, 2, 3]
+    },
+    {
+      "id": 2,
+      "name": "Industrial Engineering",
+      "institutions": [1, 4, 5]
+    },
+    {
+      "id": 3,
+      "name": "Computer Science",
+      "institutions": [2, 5]
+    },
+    {
+      "id": 4,
+      "name": "Mathematics",
+      "institutions": [2, 5, 6]
+    },
+    {
+      "id": 5,
+      "name": "Mechanical Engineering",
+      "institutions": [1, 5]
+    },
+    {
+      "id": 6,
+      "name": "Electrical Engineering",
+      "institutions": [2, 3, 5]
+    },
+    {
+      "id": 7,
+      "name": "Biological Sciences",
+      "institutions": [2, 5]
+    },
+    {
+      "id": 8,
+      "name": "Chemical Engineering",
+      "institutions": [2, 4, 5]
+    },
+    {
+      "id": 9,
+      "name": "Civil Engineering",
+      "institutions": [1, 4, 5]
+    }
+  ]
+}

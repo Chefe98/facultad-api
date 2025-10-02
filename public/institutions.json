@@ -1,0 +1,58 @@
+{
+  "institutions": [
+    {
+      "id": 1,
+      "name": "Universidad Nacional de La Plata",
+      "acronym": "UNLP",
+      "street": "Calle 7 Nº 776",
+      "city": "La Plata",
+      "province": "Buenos Aires",
+      "phone": "0221-423-6600"
+    },
+    {
+      "id": 2,
+      "name": "Universidad de Buenos Aires",
+      "acronym": "UBA",
+      "street": "Av. Cordoba 2100",
+      "city": "CABA",
+      "province": "Buenos Aires",
+      "phone": "011-5285-6000"
+    },
+    {
+      "id": 3,
+      "name": "Universidad Tecnologica Nacional – FRLP",
+      "acronym": "UTN-FRLP",
+      "street": "Av. 60 y 124",
+      "city": "Berisso",
+      "province": "Buenos Aires",
+      "phone": "0221-425-8305"
+    },
+    {
+      "id": 4,
+      "name": "Universidad Nacional de Rosario",
+      "acronym": "UNR",
+      "street": "Cordoba 2020",
+      "city": "Rosario",
+      "province": "Santa Fe",
+      "phone": "0341-480-3000"
+    },
+    {
+      "id": 5,
+      "name": "Universidad Nacional de Cordoba",
+      "acronym": "UNC",
+      "street": "Av. Haya de la Torre 1700",
+      "city": "Córdoba",
+      "province": "Cordoba",
+      "phone": "0351-5353000"
+    },
+    {
+      "id": 6,
+      "name": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+      "acronym": "UNICEN",
+      "street": "Av. del Valle 5737",
+      "city": "Olavarria",
+      "province": "Buenos Aires",
+      "phone": "02284-412000"
+    }
+  ]
+}
